@@ -1,0 +1,2 @@
+1)rta:un git init se ejecuta dentro de la carpeta que creaste 
+2)rta:git commit se utiliza para poder poner un mensaje ah dentro de un archivo
